@@ -1,0 +1,177 @@
+@font-face {
+    font-family: 'OCR A Extended';
+    src: url('path/to/ocraextended.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+  font-family:monospace;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+nav{
+  background-color:maroon;
+  position:fixed;
+  top:0;
+  width:100%;
+  left:0;
+  height:50px;
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  z-index:2;
+}
+
+nav a{
+  color:whitesmoke;
+  text-decoration:none;
+  margin-right:30px;
+  padding:14px;
+  font-size:20px;
+}
+
+nav a:hover{
+  background-color:#aff;
+  color:black;
+}
+
+img{
+  width:100%;
+}
+
+#welcome-section{
+  background:linear-gradient(20deg,#111 ,#888,#111);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+body{
+  margin:0px;
+}
+
+h1{
+  color:black;
+  text-align:center;
+  font-size:48px;
+}
+
+section[id=welcome-section] p{
+  color:#4f4;
+  text-align:center;
+  font-size:28px;
+}
+
+#project-section{
+  background-color:#0a8;
+  display:flex;
+  flex-direction:column;
+  padding:0 40px;
+}
+
+#project-section h2{
+  padding:60px 0px 30px 0px;
+  text-align:center;
+  font-size:36px;
+}
+
+#projects{
+  display:flex;
+  justify-content:space-evenly;
+  gap:50px;
+  flex-wrap:wrap;
+}
+
+.project-tile{
+  background-color:navy;
+  color:whitesmoke;
+  border-radius:10px;
+  transition:transform 0.4s ease-in-out;
+}
+
+.project-tile a{
+  color:whitesmoke;
+  text-decoration:none;
+}
+
+.project-tile:hover,.project-tile:hover a{
+  transform:scale(1.08);
+  z-index:1;
+  color:darkorange;
+}
+
+.project-image{
+  width:450px;
+  height:300px;
+  border-radius:10px 10px 0px 0px;
+}
+
+.project-caption{
+  padding:20px;
+  margin:0px;
+  text-align:center;
+  font-size:18px;
+}
+#profile-link{
+  text-decoration:none;
+  display:flex;
+  justify-content:center;
+}
+
+#profile-link button{
+  margin:40px 0px;
+  padding:10px 15px;
+  border-radius:15px;
+  font-size:20px;
+  transition:background-color  ease-in-out 0.3s, color ease-in-out 0.3s;
+}
+
+#profile-link button:hover{
+  background-color:navy;
+  color:darkorange;
+  cursor:pointer;
+}
+
+#profile-link button span{
+  font-size:26px;
+  padding-right:5px;
+  display:inline-block;
+  font-weight:bold;
+  transition:transform ease-in-out 0.3s;
+}
+
+#profile-link button:hover span{
+  transform:translate(5px,0);
+}
+
+#contact-section{
+  display:flex;
+  justify-content:space-evenly;
+  padding:20px 0;
+  background-color:#305;
+}
+
+#contact-section a{
+  color:whitesmoke;
+  text-decoration:none;
+}
+
+#contact-section a:hover{
+  color:lightblue;
+}
+
+@media (max-width:500px){
+  nav a{
+    font-size:14px;
+  }
+  img{
+    max-width:300px;
+    max-height:200px;
+  }
+}
